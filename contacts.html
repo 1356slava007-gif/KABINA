@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KABINA | Контакти</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px; margin-top: 50px;
+        }
+        .info-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-left: 5px solid var(--accent);
+            text-align: left;
+            border-radius: 5px;
+            border: 1px solid var(--border);
+        }
+        .info-card h3 { color: var(--accent); margin-bottom: 20px; }
+        .info-card p { margin-bottom: 15px; font-size: 18px; color: #fff; }
+        
+        /* ВИПРАВЛЕНО: Статична заглушка замість інтерактивної карти, яка блокується браузером */
+        .map-box-placeholder {
+            background-color: #1a1a1a;
+            border: 1px solid var(--border);
+            height: 450px;
+            border-radius: 5px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            color: #444; font-family: monospace; text-align: center; padding: 20px;
+        }
+        .map-box-placeholder strong { color: #666; font-size: 18px; margin-bottom: 10px; }
+        
+        .social-link {
+            display: inline-block;
+            margin-top: 25px;
+            color: var(--accent);
+            text-decoration: none;
+            border: 2px solid var(--accent);
+            padding: 12px 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+            border-radius: 3px;
+        }
+        .social-link:hover { background: var(--accent); color: #fff; }
+    </style>
+</head>
+<body class="page-fade" style="display:flex; flex-direction:column;">
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="team.html">Команда</a>
+        <a href="contacts.html" class="active">Контакти</a>
+    </nav>
+
+    <div class="container" style="padding: 80px 0;">
+        <h1 class="section-title">КОНТАКТИ</h1>
+        
+        <div class="contacts-grid">
+            
+            <div class="info-card">
+                <h3>ЯК НАС ЗНАЙТИ?</h3>
+                <p>📍 м. Житомир,<br> вул. Київська, 105</p>
+                <p>📞 +380 (XX) XXX XX XX</p>
+                <p>⏰ Пн-Нд: 10:00 — 21:00</p>
+                
+                <a href="https://instagram.com" class="social-link">INSTAGRAM</a>
+            </div>
+
+            <div class="map-box-placeholder">
+                <strong>[ ІНТЕРАКТИВНА КАРТА ]</strong>
+                <p>м. Житомир, вул. Київська, 105</p>
+                <p style="font-size:12px; color:#333;">(Карта блокується при локальному відкритті файлу)</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 BARBERSHOP KABINA | Житомир, вул. Київська, 105</p>
+            <p>Засновник: <strong>Ілля Чернявський</strong></p>
+        </div>
+    </footer>
+
+</body>
+</html>

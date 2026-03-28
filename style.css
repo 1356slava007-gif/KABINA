@@ -1,0 +1,120 @@
+/* =========================================
+   BARBERSHOP KABINA - PREMIUM LOFT STYLE
+   ========================================= */
+
+:root {
+    --accent: #ff4d00;
+    --dark-bg: #0a0a0a;
+    --card-bg: rgba(20, 20, 20, 0.95);
+    --text-light: #ffffff;
+    --border: #252525;
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    /* ВИПРАВЛЕНО ФОН: Градієнт, що імітує бетон, замість картинки */
+    background-color: var(--dark-bg);
+    background-image: 
+        radial-gradient(at 10% 10%, rgba(30, 30, 30, 0.5) 0px, transparent 50%),
+        radial-gradient(at 90% 90%, rgba(20, 20, 20, 0.5) 0px, transparent 50%),
+        linear-gradient(180deg, #050505 0%, #101010 100%);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 80px; height: 3px;
+    background-color: var(--accent);
+}
+
+nav {
+    background: rgba(0,0,0,0.95);
+    padding: 20px 0;
+    text-align: center;
+    position: sticky; top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin: 0 15px;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--accent);
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: 1px solid var(--accent);
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--accent);
+}
+
+.page-fade {
+    animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    padding: 50px 0;
+    background-color: #050505;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    nav a { margin: 0 7px; font-size: 11px; }
+}

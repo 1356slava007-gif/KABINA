@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KABINA | Barbershop Zhytomyr - Головна</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        /* HERO СТИЛІ */
+        header.hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), 
+                        url('https://images.unsplash.com/photo-1521415170310-8b17b075e1f0?auto=format&fit=crop&q=80&w=1470') no-repeat center center/cover;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center;
+        }
+        .hero-content h1 { font-size: 90px; margin-bottom: 15px; color: #fff; }
+        .hero-content p { font-size: 22px; color: var(--accent); font-weight: bold; margin-bottom: 30px; }
+        
+        /* ПРО НАС */
+        .about-section { padding: 80px 0; background: var(--card-bg); margin: 50px 0; border-radius: 10px; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; text-align: left; }
+        
+        /* МОБІЛЬНА ВЕРСІЯ ПРО НАС */
+        @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; text-align: center; } }
+    </style>
+</head>
+<body class="page-fade">
+
+    <nav>
+        <a href="index.html" class="active">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="team.html">Команда</a>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="animate__animated animate__backInDown">KABINA</h1>
+            <p class="animate__animated animate__fadeInUp animate__delay-1s">Стрижемо. Голимо. Поважаємо.</p>
+            <a href="contacts.html" class="btn animate__animated animate__pulse animate__infinite">ЗАПИСАТИСЯ</a>
+        </div>
+    </header>
+
+    <section class="container" style="padding: 60px 0;">
+        <div style="background: rgba(255, 77, 0, 0.1); border: 2px dashed var(--accent); padding: 40px; text-align: center;">
+            <div style="background: var(--accent); color: #fff; padding: 5px 15px; display: inline-block; transform: skewX(-15deg); font-weight: bold; margin-bottom: 20px;">АКЦІЯ</div>
+            <h2 style="font-size: 36px; color: #fff; margin-bottom: 15px;">ПЕРШИЙ ЗАЇЗД: -20%</h2>
+            <p style="color: #ccc; max-width: 600px; margin: 0 auto 20px;">Ще не був у «КАБІНІ»? Отримай знижку 20% на першу стрижку за промокодом:</p>
+            <div style="font-family: monospace; font-size: 20px; color: #fff; background: #000; padding: 10px 20px; display: inline-block;">KABINA2026</div>
+        </div>
+    </section>
+
+    <section class="container about-section">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left;">ХТО МИ ЕЄ</h2>
+                <p>KABINA — це не просто перукарня, це чоловічий клуб у центрі Житомира. Тут панує атмосфера лофту, брутальності та справжньої майстерності.</p>
+                <p>Ми створили простір, де ти можеш розслабитися, випити кави або щось міцніше, і отримати преміальний догляд за волоссям та бородою.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1599351431247-f10b21ce53e2?auto=format&fit=crop&q=80&w=600" alt="Interior" width="100%" style="border: 2px solid var(--border);">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 BARBERSHOP KABINA | Житомир, вул. Київська, 105</p>
+            <p>Засновник: <strong>Ілля Чернявський</strong></p>
+        </div>
+    </footer>
+
+</body>
+</html>
